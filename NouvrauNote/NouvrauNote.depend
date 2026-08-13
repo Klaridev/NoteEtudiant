@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1731927286 source:g:\langage c\nouvraunote\main.c
+	<stdio.h>
+	<string.h>
+	<windows.h>
+
